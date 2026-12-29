@@ -43,12 +43,21 @@ html[data-theme="dark"] {
     --global-code-background-color      : #fafafa;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : #{$light-gray};
-    --global-link-color                 : #{$link};
-    --global-link-color-hover           : #{$link-dark};
-    --global-link-color-visited         : #{$link-light};
+    --global-link-color                 : #6fcbe3;
+    --global-link-color-hover           : #a5dfee;
+    --global-link-color-visited         : #8fd3e6;
     --global-masthead-link-color        : #{$text};
     --global-masthead-link-color-hover  : #{$background-light};
     --global-text-color                 : #{$text};
     --global-text-color-light           : #{$light-gray};
-    --global-thead-color                : #{$background-lighter};
+    --global-thead-color                : #333333;
+}
+
+/* Brand icons and grey notes that are too dark on the dark background */
+html[data-theme="dark"] {
+    .author__urls .fa-github,
+    .author__urls .fa-linkedin,
+    .page__footer .fa-github { color: #{$text}; }
+    th { background-color: #333333; }
+    .post-references { color: #c8ccce !important; }
 }

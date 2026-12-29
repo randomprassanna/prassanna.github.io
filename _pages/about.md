@@ -114,48 +114,46 @@ permalink: /
     text-decoration: underline;
   }
 
-  @media (prefers-color-scheme: dark) {
-    .section h2 {
-      color: #ecf0f1;
-      border-bottom-color: #34495e;
-    }
-    .experience-chart p {
-      color: #bdc3c7;
-    }
-    .experience-chart .chart-label {
-      color: #ecf0f1;
-    }
-    .experience-chart .chart-bar-wrap {
-      background: #2c3e50;
-    }
-    .research-interests li {
-      color: #bdc3c7;
-    }
-    .research-interests li strong {
-      color: #ecf0f1;
-    }
-    .recent-publications li,
-    .recent-posts li,
-    .current-directions li {
-      color: #bdc3c7;
-    }
-    .recent-publications a,
-    .recent-posts a {
-      color: #5dade2;
-    }
-    .recent-publications a:hover,
-    .recent-posts a:hover {
-      color: #85c1e9;
-    }
-    .post-date {
-      color: #95a5a6;
-    }
-    .view-all {
-      color: #bdc3c7;
-    }
-    .view-all:hover {
-      color: #5dade2;
-    }
+  html[data-theme="dark"] .section h2 {
+    color: #ecf0f1;
+    border-bottom-color: #34495e;
+  }
+  html[data-theme="dark"] .experience-chart p {
+    color: #bdc3c7;
+  }
+  html[data-theme="dark"] .experience-chart .chart-label {
+    color: #ecf0f1;
+  }
+  html[data-theme="dark"] .experience-chart .chart-bar-wrap {
+    background: #2c3e50;
+  }
+  html[data-theme="dark"] .research-interests li {
+    color: #bdc3c7;
+  }
+  html[data-theme="dark"] .research-interests li strong {
+    color: #ecf0f1;
+  }
+  html[data-theme="dark"] .recent-publications li,
+  html[data-theme="dark"] .recent-posts li,
+  html[data-theme="dark"] .current-directions li {
+    color: #bdc3c7;
+  }
+  html[data-theme="dark"] .recent-publications a,
+  html[data-theme="dark"] .recent-posts a {
+    color: #8ecdf0;
+  }
+  html[data-theme="dark"] .recent-publications a:hover,
+  html[data-theme="dark"] .recent-posts a:hover {
+    color: #b5dff5;
+  }
+  html[data-theme="dark"] .post-date {
+    color: #bdc3c7;
+  }
+  html[data-theme="dark"] .view-all {
+    color: #bdc3c7;
+  }
+  html[data-theme="dark"] .view-all:hover {
+    color: #8ecdf0;
   }
 </style>
 

@@ -119,7 +119,7 @@ $$ \begin{align*}
 \text{Biological vision} &\colon \text{local contrast normalization (center-surround)}
 \end{align*} $$
 
-<p style="font-size:0.9em; color:#888; margin-top:50px;">
+<p class="post-references" style="font-size:0.9em; color:#666; margin-top:50px;">
 Key References:  
 Ioffe & Szegedy (2015). Batch Normalization.  
 Ba, Kiros & Hinton (2016). Layer Normalization.  
