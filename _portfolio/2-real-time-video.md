@@ -1,12 +1,12 @@
 ---
 title: "Real-time video AI for endoscopy"
-excerpt: "Cut per-frame rendering from 25 ms to 2 ms with custom CUDA kernels in a live medical video application."
+excerpt: "Getting an AI overlay to keep up with live endoscopy video, from 25 ms a frame down to 2 ms."
 collection: portfolio
 ---
 
 **The problem.** An AI overlay on live endoscopy video is only useful if it keeps up with the camera. At 20 frames per second, each frame has a budget of 50 ms for everything.
 
-**What I did.** I rebuilt the rendering service in two steps:
+**What changed.** I rebuilt the rendering service in two steps:
 
 | Version | Time per frame |
 |---|---|
@@ -14,6 +14,6 @@ collection: portfolio
 | CuPy | 10 ms |
 | Custom CUDA kernels | 2 ms |
 
-I also led the team of 4–5 data scientists that released the product, and owned its production models and inference pipeline.
+This was part of a larger product, which I worked on with a team of 4–5 data scientists through to its release.
 
 **Tools.** CUDA C/C++, CuPy, pybind11, TensorRT, ONNX.

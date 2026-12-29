@@ -2,7 +2,7 @@
 layout: archive
 title: "CV"
 permalink: /cv/
-description: "CV of Prassanna Langote, machine learning research engineer."
+description: "Work, publications and studies of Prassanna Langote."
 author_profile: true
 redirect_from:
   - /resume
@@ -10,7 +10,7 @@ redirect_from:
 
 {% include base_path %}
 
-Machine learning research engineer working in AI since 2022. Based in India. [Email me](mailto:prassannalangote@gmail.com) for the PDF version.
+My work and studies so far.
 
 Experience
 ======

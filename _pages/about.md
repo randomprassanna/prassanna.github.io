@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Prassanna Langote"
-description: "Machine learning research engineer working on self-supervised learning, computer vision and real-time AI."
+description: "Prassanna Langote works on self-supervised learning, computer vision and real-time AI."
 permalink: /
 ---
 
@@ -158,23 +158,32 @@ permalink: /
 </style>
 
 <div markdown="1">
-I'm a machine learning research engineer. I work on **self-supervised learning, computer vision and real-time AI**, and I take ideas from papers through experiments to deployed systems.
+I work on how machines learn to see. Lately, much of that is self-supervised learning: letting a model learn from raw images before anyone has labelled them. The other part is speed, so that a model can keep up with live video.
 
-I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at mlHealth 360, where I lead a 9–10 person team building brain CT and chest X-ray models. Before that I built real-time video AI and custom CUDA kernels at Endovision, and generative models for virtual try-on at Mirrorsize.
+I'm at mlHealth 360, where my team and I build models that read brain CT scans and chest X-rays. Before that I spent almost three years at Endovision, working on AI for live endoscopy video. My first AI work was in 2022 at Mirrorsize, on generative models for virtual try-on.
 
-[See my projects](/portfolio/){: .btn} [Read my CV](/cv/){: .btn} [Email me](mailto:prassannalangote@gmail.com){: .btn}
+I came to AI by a longer route, through a degree in civil engineering and then one in business economics.
 </div>
 
 <div class="section" markdown="1">
-<h2>News</h2>
+<h2>Recently</h2>
 
-* **2026:** First-author full paper on label-efficient hemorrhage segmentation submitted to MIDL 2027, and an abstract submitted to SIIM 2027. Both are [under review](/publications/).
-* **February 2026:** First-author chapter published in the [Compendium on Real World Impact of AI in Health](/publication/2026-02-26-health-ai-compendium) (IndiaAI Mission, WHO, MoH&FW, ICMR).
+* **2026:** We submitted a paper to MIDL 2027 on segmenting brain hemorrhages from few labels, and an abstract to SIIM 2027. Both are [under review](/publications/).
+* **February 2026:** Our chapter on brain CT AI in India came out in the [Compendium on Real World Impact of AI in Health](/publication/2026-02-26-health-ai-compendium).
+</div>
+
+<div class="section current-directions">
+  <h2>Working on Now</h2>
+  <ul>
+    <li>Adapting LeJEPA to 3D images</li>
+    <li>Learning from few labels</li>
+    <li>Vision-language models, and learning across imaging and biological data</li>
+  </ul>
 </div>
 
 <div class="section experience-chart">
-  <h2>AI Experience</h2>
-  <p>Research and production work since 2022. Areas overlap.</p>
+  <h2>What I've Worked On</h2>
+  <p>Roughly how long I have spent in each area since 2022. They overlap.</p>
 
   <div class="chart-row">
     <div class="chart-label">Computer vision</div>
@@ -231,7 +240,7 @@ I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at 
 </div>
 
 <div class="section recent-publications">
-  <h2>Recent Publications</h2>
+  <h2>Publications</h2>
   <ul>
     {% assign sorted_pubs = site.publications | sort: 'date' | reverse %}
     {% for publication in sorted_pubs limit:5 %}
@@ -245,7 +254,7 @@ I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at 
 </div>
 
 <div class="section recent-posts">
-  <h2>Recent Blog Posts</h2>
+  <h2>Writing</h2>
   <ul>
     {% for post in site.posts limit:5 %}
       <li><a href="{{ post.url }}">{{ post.title }}</a><span class="post-date">({{ post.date | date: "%B %d, %Y" }})</span></li>
@@ -255,13 +264,4 @@ I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at 
     {% endif %}
   </ul>
   <a href="/year-archive/" class="view-all">View All Posts →</a>
-</div>
-
-<div class="section current-directions">
-  <h2>Current Research Directions</h2>
-  <ul>
-    <li>Adapting LeJEPA to 3D images</li>
-    <li>Learning from few labels</li>
-    <li>Vision-language models, and learning across imaging and biological data</li>
-  </ul>
 </div>
