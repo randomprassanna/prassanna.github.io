@@ -169,7 +169,7 @@ I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at 
 <div class="section" markdown="1">
 <h2>News</h2>
 
-* **2026:** One full paper submitted to MIDL 2027 (first author) and one abstract submitted to SIIM 2027. Both are under review.
+* **2026:** First-author full paper on label-efficient hemorrhage segmentation submitted to MIDL 2027, and an abstract submitted to SIIM 2027. Both are [under review](/publications/).
 * **February 2026:** First-author chapter published in the [Compendium on Real World Impact of AI in Health](/publication/2026-02-26-health-ai-compendium) (IndiaAI Mission, WHO, MoH&FW, ICMR).
 </div>
 

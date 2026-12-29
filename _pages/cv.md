@@ -40,8 +40,11 @@ Experience
 Publications
 ======
 * **Langote, P.**, Shankar, M., Sinwar, K. S., Chuladhara, P. (2026). [Bridging the Neuroradiology Divide: Deploying Specialized, Indigenous AI to Augment Diagnostic Expertise in India](/publication/2026-02-26-health-ai-compendium). *Compendium on Real World Impact of AI in Health.*
-* Full paper, first and corresponding author. Under review at MIDL 2027.
-* Research abstract, presenting author. Under review at SIIM 2027.
+
+**Under review**
+
+* **Langote, P.** (first and corresponding author), Jain, A., Lakra, T., Dixit, V., Shankar, M. *In-Domain Self-Supervised Pretraining for Label-Efficient Intracranial Hemorrhage Segmentation and Detection: A Controlled Comparison with nnFoundation.* Full paper, submitted to MIDL 2027 (Medical Imaging with Deep Learning).
+* **Langote, P.** (presenting author), et al. Research abstract on automated head CT reporting, submitted to SIIM 2027 (Society for Imaging Informatics in Medicine). Title withheld while it is in blind review.
 
 Skills
 ======
