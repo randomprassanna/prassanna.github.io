@@ -21,6 +21,7 @@ categories: [Deep Learning]
   border-radius: 8px;
   font-family: monospace;
   white-space: pre;
+  overflow-x: auto;
   margin: 18px 0;
   line-height: 1.4;
 }
@@ -46,14 +47,14 @@ $$ \mu_j = \frac{1}{B} \sum_{i=1}^{B} x_{ij}, \qquad
 $$ \hat{x}_{ij} = \frac{x_{ij} - \mu_j}{\sqrt{\sigma_j^2 + \epsilon}}, \qquad
 y_{ij} = \gamma_j \hat{x}_{ij} + \beta_j $$
 
-<div class="diagram">
+<pre class="diagram">
 BatchNorm (per channel)
 x_{1j}   x_{2j}   …   x_{Bj}
   │        │           │
   ─────── batch mean & variance ───────
                    │
              normalize + affine (γⱼ, βⱼ)
-</div>
+</pre>
 
 <h2>Why BatchNorm Aligns with Convolutional Architectures</h2>
 <p>
@@ -70,14 +71,14 @@ $$ \mu_i = \frac{1}{d} \sum_{j=1}^{d} x_{ij}, \qquad
 $$ \hat{x}_{ij} = \frac{x_{ij} - \mu_i}{\sqrt{\sigma_i^2 + \epsilon}}, \qquad
 y_{ij} = \gamma_j \hat{x}_{ij} + \beta_j $$
 
-<div class="diagram">
+<pre class="diagram">
 LayerNorm (per sample/token)
 x_{i1}   x_{i2}   …   x_{id}
   │        │           │
   ─────── feature mean & variance ───────
                    │
              normalize + affine (γⱼ, βⱼ)
-</div>
+</pre>
 
 <h2>Why Transformers Require LayerNorm</h2>
 <p>
