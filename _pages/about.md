@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Prassanna Langote"
-description: "Machine learning research engineer working on self-supervised learning, 3D vision and medical imaging."
+description: "Machine learning research engineer working on self-supervised learning, computer vision and real-time AI."
 permalink: /
 ---
 
@@ -54,11 +54,12 @@ permalink: /
     box-shadow: inset 0 -2px 4px rgba(0,0,0,0.08);
     transition: width 0.8s ease-in-out;
   }
-  .bar-endoscopy { background: linear-gradient(90deg, #2980b9, #3498db); width: 100%; }
-  .bar-multimodal { background: linear-gradient(90deg, #8e44ad, #9b59b6); width: 66.66%; }
-  .bar-radiology { background: linear-gradient(90deg, #27ae60, #2ecc71); width: 33.33%; }
-  .bar-pathology { background: linear-gradient(90deg, #d35400, #e67e22); width: 33.33%; }
-  .bar-protein { background: linear-gradient(90deg, #16a085, #1abc9c); width: 16.66%; }
+  .bar-vision { background: linear-gradient(90deg, #2980b9, #3498db); width: 92%; }
+  .bar-medical { background: linear-gradient(90deg, #27ae60, #2ecc71); width: 80%; }
+  .bar-realtime { background: linear-gradient(90deg, #d35400, #e67e22); width: 60%; }
+  .bar-multimodal { background: linear-gradient(90deg, #8e44ad, #9b59b6); width: 40%; }
+  .bar-ssl { background: linear-gradient(90deg, #c0392b, #e74c3c); width: 24%; }
+  .bar-protein { background: linear-gradient(90deg, #16a085, #1abc9c); width: 14%; }
   
   .research-interests ul {
     list-style: none;
@@ -159,9 +160,9 @@ permalink: /
 </style>
 
 <div markdown="1">
-I'm a machine learning research engineer. I work on **self-supervised learning and 3D vision for medical imaging**, and I take ideas from papers through experiments to deployed systems.
+I'm a machine learning research engineer. I work on **self-supervised learning, computer vision and real-time AI**, and I take ideas from papers through experiments to deployed systems.
 
-I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at mlHealth 360, where I lead a 9–10 person team building brain CT and chest X-ray models. Before that I built real-time video AI for endoscopy at Endovision.
+I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at mlHealth 360, where I lead a 9–10 person team building brain CT and chest X-ray models. Before that I built real-time video AI and custom CUDA kernels at Endovision, and generative models for virtual try-on at Mirrorsize.
 
 [See my projects](/portfolio/){: .btn} [Read my CV](/cv/){: .btn} [Email me](mailto:prassannalangote@gmail.com){: .btn}
 </div>
@@ -174,37 +175,44 @@ I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at 
 </div>
 
 <div class="section experience-chart">
-  <h2>Clinical AI Experience</h2>
-  <p>Hands-on research across medical imaging and multimodal AI domains.</p>
-  
+  <h2>AI Experience</h2>
+  <p>Research and production work since 2022. Areas overlap.</p>
+
   <div class="chart-row">
-    <div class="chart-label">Endoscopy</div>
+    <div class="chart-label">Computer vision</div>
     <div class="chart-bar-wrap">
-      <div class="chart-bar bar-endoscopy">3 yrs</div>
+      <div class="chart-bar bar-vision">4+ yrs</div>
     </div>
   </div>
-  
+
+  <div class="chart-row">
+    <div class="chart-label">Medical imaging</div>
+    <div class="chart-bar-wrap">
+      <div class="chart-bar bar-medical">4 yrs</div>
+    </div>
+  </div>
+
+  <div class="chart-row">
+    <div class="chart-label">Real-time video AI</div>
+    <div class="chart-bar-wrap">
+      <div class="chart-bar bar-realtime">3 yrs</div>
+    </div>
+  </div>
+
   <div class="chart-row">
     <div class="chart-label">Multimodal AI</div>
     <div class="chart-bar-wrap">
       <div class="chart-bar bar-multimodal">2 yrs</div>
     </div>
   </div>
-  
+
   <div class="chart-row">
-    <div class="chart-label">Radiology</div>
+    <div class="chart-label">Self-supervised</div>
     <div class="chart-bar-wrap">
-      <div class="chart-bar bar-radiology">1 yr</div>
+      <div class="chart-bar bar-ssl">1 yr</div>
     </div>
   </div>
-  
-  <div class="chart-row">
-    <div class="chart-label">Pathology</div>
-    <div class="chart-bar-wrap">
-      <div class="chart-bar bar-pathology">1 yr</div>
-    </div>
-  </div>
-  
+
   <div class="chart-row">
     <div class="chart-label">Protein / BioML</div>
     <div class="chart-bar-wrap">
@@ -216,10 +224,11 @@ I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at 
 <div class="section research-interests">
   <h2>Research Interests</h2>
   <ul>
-    <li><strong>Medical Image Understanding</strong> — Endoscopy, radiology, and digital pathology</li>
-    <li><strong>Multimodal Learning</strong> — Integration of vision, language, and biological data</li>
-    <li><strong>Representation Learning</strong> — Self-supervised and transfer learning for clinical data</li>
-    <li><strong>Protein & Structural Biology</strong> — Emerging work at the intersection of AI and bioinformatics</li>
+    <li><strong>Representation Learning</strong>: self-supervised learning, JEPA-style prediction and world models</li>
+    <li><strong>Computer Vision</strong>: 2D and 3D segmentation, detection and video understanding</li>
+    <li><strong>Multimodal Learning</strong>: combining vision, language and biological data</li>
+    <li><strong>Real-Time AI</strong>: CUDA, TensorRT and ONNX for models that run on live video</li>
+    <li><strong>AI for Science and Health</strong>: medical imaging, proteins and structural biology</li>
   </ul>
 </div>
 
@@ -253,8 +262,8 @@ I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at 
 <div class="section current-directions">
   <h2>Current Research Directions</h2>
   <ul>
-    <li>Vision-language models for medical imaging</li>
-    <li>Learning from limited clinical datasets</li>
-    <li>Cross-modal learning between imaging and biological data</li>
+    <li>Adapting LeJEPA to 3D images</li>
+    <li>Learning from few labels</li>
+    <li>Vision-language models, and learning across imaging and biological data</li>
   </ul>
 </div>
