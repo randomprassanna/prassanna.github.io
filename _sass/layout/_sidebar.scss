@@ -93,9 +93,16 @@
     height: auto;
   }
 
+  background-color: var(--global-bg-color);
+
   img {
     max-width: 175px;
     border-radius: 50%;
+    // Safari can leave a white box behind the round photo in dark mode.
+    -webkit-clip-path: circle(50%);
+            clip-path: circle(50%);
+    -webkit-transition: none;
+            transition: none;
   }
 }
 
