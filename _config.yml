@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Prassanna Langote"
 title_separator          : "-"
 name                     : &name "Prassanna Langote"
-description              : &description "personal description"
+description              : &description "Machine learning research engineer: self-supervised learning, 3D vision and medical imaging."
 url                      : https://prassannaearth.com #https://academicpages.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "randomprassanna/prassanna.github.io"
@@ -23,11 +23,11 @@ repository               : "randomprassanna/prassanna.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "prassanna langote"
+  name             : "Prassanna Langote"
   pronouns         : # example: "she/her"  
-  bio              : "Full Stack AI research and engineering"
-  location         : "New Delhi"
-  employer         : "University of Delhi"
+  bio              : "ML research engineer. Self-supervised learning, 3D vision, medical imaging."
+  location         : "India"
+  employer         : "mlHealth 360"
   uri              : # URL
   email            : "prassannalangote@gmail.com" 
 
@@ -49,7 +49,7 @@ author:
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : 
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -58,7 +58,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "prassanna-l-b0a68282"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -76,6 +76,8 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
+  chapters:
+    title: 'Book and report chapters'
   books:
     title: 'Books'
   manuscripts:
@@ -87,7 +89,7 @@ publication_category:
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 160
-future                   : true
+future                   : false
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:

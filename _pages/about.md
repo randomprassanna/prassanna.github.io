@@ -1,6 +1,7 @@
 ---
 layout: single
-title: "About"
+title: "Prassanna Langote"
+description: "Machine learning research engineer working on self-supervised learning, 3D vision and medical imaging."
 permalink: /
 ---
 
@@ -157,6 +158,21 @@ permalink: /
   }
 </style>
 
+<div markdown="1">
+I'm a machine learning research engineer. I work on **self-supervised learning and 3D vision for medical imaging**, and I take ideas from papers through experiments to deployed systems.
+
+I have worked in AI since 2022. Today I'm a Senior Data Scientist (Research) at mlHealth 360, where I lead a 9–10 person team building brain CT and chest X-ray models. Before that I built real-time video AI for endoscopy at Endovision.
+
+[See my projects](/portfolio/){: .btn} [Read my CV](/cv/){: .btn} [Email me](mailto:prassannalangote@gmail.com){: .btn}
+</div>
+
+<div class="section" markdown="1">
+<h2>News</h2>
+
+* **2026:** One full paper submitted to MIDL 2027 (first author) and one abstract submitted to SIIM 2027. Both are under review.
+* **February 2026:** First-author chapter published in the [Compendium on Real World Impact of AI in Health](/publication/2026-02-26-health-ai-compendium) (IndiaAI Mission, WHO, MoH&FW, ICMR).
+</div>
+
 <div class="section experience-chart">
   <h2>Clinical AI Experience</h2>
   <p>Hands-on research across medical imaging and multimodal AI domains.</p>
@@ -231,7 +247,7 @@ permalink: /
       <li><em>No blog posts found.</em></li>
     {% endif %}
   </ul>
-  <a href="/blog/" class="view-all">View All Posts →</a>
+  <a href="/year-archive/" class="view-all">View All Posts →</a>
 </div>
 
 <div class="section current-directions">

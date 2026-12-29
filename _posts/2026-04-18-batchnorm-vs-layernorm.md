@@ -68,7 +68,7 @@ LayerNorm computes statistics independently for each sample \(i\) across its fea
 $$ \mu_i = \frac{1}{d} \sum_{j=1}^{d} x_{ij}, \qquad
 \sigma_i^2 = \frac{1}{d} \sum_{j=1}^{d} (x_{ij} - \mu_i)^2 $$
 $$ \hat{x}_{ij} = \frac{x_{ij} - \mu_i}{\sqrt{\sigma_i^2 + \epsilon}}, \qquad
-y_{ij} = \gamma_i \hat{x}_{ij} + \beta_i $$
+y_{ij} = \gamma_j \hat{x}_{ij} + \beta_j $$
 
 <div class="diagram">
 LayerNorm (per sample/token)
@@ -76,7 +76,7 @@ x_{i1}   x_{i2}   …   x_{id}
   │        │           │
   ─────── feature mean & variance ───────
                    │
-             normalize + affine (γᵢ, βᵢ)
+             normalize + affine (γⱼ, βⱼ)
 </div>
 
 <h2>Why Transformers Require LayerNorm</h2>

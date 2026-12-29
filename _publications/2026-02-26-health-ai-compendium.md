@@ -1,21 +1,11 @@
 ---
-title: "Health Use Cases AI Compendium"
+title: "Bridging the Neuroradiology Divide: Deploying Specialized, Indigenous AI to Augment Diagnostic Expertise in India"
 collection: publications
-category: manuscripts
+category: chapters
 permalink: /publication/2026-02-26-health-ai-compendium
-excerpt: "A chapter on health use cases in AI, covering biomedical applications and multimodal learning approaches."
+excerpt: 'Use Case 01 in the compendium, on deploying brain CT AI where neuroradiologists are scarce.'
 date: 2026-02-26
-venue: "India AI Impact Summit 2026 Compendium"
-paperurl: "/files/Health_Use_cases_AI_Compendium_ad0551b6ef.pdf"
-citation: 'Langote, Prassanna. (2026). "Health Use Cases AI Compendium." <i>AI Compendium</i>.'
+venue: 'Compendium on Real World Impact of AI in Health'
+paperurl: '/files/Health_Use_cases_AI_Compendium_ad0551b6ef.pdf'
+citation: 'Langote, P., Shankar, M., Sinwar, K. S., Chuladhara, P. (2026). &quot;Bridging the Neuroradiology Divide: Deploying Specialized, Indigenous AI to Augment Diagnostic Expertise in India.&quot; Use Case 01 in <i>Compendium on Real World Impact of AI in Health</i>. IndiaAI Mission (MeitY), WHO, MoH&amp;FW, ICMR.'
 ---
-
-<p>
-This chapter explores health use cases in artificial intelligence, with focus on biomedical vision, medical imaging, and multimodal learning applications.
-</p>
-
-<p>
-<a href="/files/Health_Use_cases_AI_Compendium_ad0551b6ef.pdf" target="_blank">
-Read Full Chapter (PDF)
-</a>
-</p>
