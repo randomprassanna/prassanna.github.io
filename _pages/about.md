@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Prassanna Langote"
-description: "Prassanna Langote works on self-supervised learning, computer vision and real-time AI."
+description: "Prassanna Langote: world models, physical AI and deep-tech research."
 permalink: /
 ---
 
@@ -158,9 +158,11 @@ permalink: /
 </style>
 
 <div markdown="1">
-I work on how machines learn to see. Lately, much of that is self-supervised learning: letting a model learn from raw images before anyone has labelled them. The other part is speed, so that a model can keep up with live video.
+Lately I've been drawn to world models: AI that learns how the physical world behaves by watching it, and can predict what comes next. That leads to physical AI, where a model has to sense, predict and respond in real time.
 
-I'm at mlHealth 360, where my team and I build models that read brain CT scans and chest X-rays. Before that I spent almost three years at Endovision, working on AI for live endoscopy video. My first AI work was in 2022 at Mirrorsize, on generative models for virtual try-on.
+My way in is self-supervised learning. I'm adapting [LeJEPA](https://arxiv.org/abs/2511.08544) to 3D images. It learns by predicting how different views of the same image relate, without rebuilding every pixel. The other half is speed: I spent almost three years making models keep up with live video.
+
+I'm at mlHealth 360, where my team and I build models that read brain CT scans and chest X-rays. The live video work was at Endovision, on AI for endoscopy. My first AI work was in 2022 at Mirrorsize, on generative models for virtual try-on.
 
 I came to AI by a longer route, through a degree in civil engineering and then one in business economics.
 </div>
@@ -175,9 +177,9 @@ I came to AI by a longer route, through a degree in civil engineering and then o
 <div class="section current-directions">
   <h2>Working on Now</h2>
   <ul>
+    <li>World models, and how JEPA-style prediction leads to them</li>
     <li>Adapting LeJEPA to 3D images</li>
     <li>Learning from few labels</li>
-    <li>Vision-language models, and learning across imaging and biological data</li>
   </ul>
 </div>
 
@@ -231,11 +233,11 @@ I came to AI by a longer route, through a degree in civil engineering and then o
 <div class="section research-interests">
   <h2>Research Interests</h2>
   <ul>
-    <li><strong>Representation Learning</strong>: self-supervised learning, JEPA-style prediction and world models</li>
-    <li><strong>Computer Vision</strong>: 2D and 3D segmentation, detection and video understanding</li>
+    <li><strong>World Models</strong>: predicting how a scene changes, in a learned representation instead of in pixels</li>
+    <li><strong>Physical AI</strong>: models that sense the real world through cameras and scanners, and respond in time</li>
+    <li><strong>Representation Learning</strong>: self-supervised learning, JEPA and masked-image modelling</li>
     <li><strong>Multimodal Learning</strong>: combining vision, language and biological data</li>
-    <li><strong>Real-Time AI</strong>: CUDA, TensorRT and ONNX for models that run on live video</li>
-    <li><strong>AI for Science and Health</strong>: medical imaging, proteins and structural biology</li>
+    <li><strong>Deep Tech</strong>: long-horizon research where AI meets hardware, medicine and biology</li>
   </ul>
 </div>
 
